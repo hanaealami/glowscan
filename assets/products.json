@@ -1,0 +1,1493 @@
+{
+  "P01": {
+    "product_name": "CeraVe Moisturizing Cream",
+    "brand": "CeraVe",
+    "category": "Moisturizer",
+    "skin_type": "dry,normal,sensitive",
+    "price_tier": "Budget",
+    "base_score": 60.0,
+    "barcode": "3606000537729",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 2,
+      "total": 5
+    },
+    "ingredients": [
+      {
+        "name": "Ceramide NP",
+        "inci": "Ceramide NP",
+        "label": "beneficial",
+        "reason": "Restores skin barrier, reduces transepidermal water loss",
+        "concern": "barrier-repair",
+        "skin": "dry,normal,sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Hyaluronic Acid",
+        "inci": "Sodium Hyaluronate",
+        "label": "beneficial",
+        "reason": "Attracts and retains moisture deep in skin",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Niacinamide",
+        "inci": "Niacinamide",
+        "label": "beneficial",
+        "reason": "Reduces redness and evens skin tone",
+        "concern": "brightener",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Petrolatum",
+        "inci": "Petrolatum",
+        "label": "neutral",
+        "reason": "Occlusive, locks in moisture safely",
+        "concern": "occlusives",
+        "skin": "dry",
+        "ewg": 1
+      },
+      {
+        "name": "Carbomer",
+        "inci": "Carbomer",
+        "label": "neutral",
+        "reason": "Thickener and gelling agent",
+        "concern": "thickener",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P02": {
+    "product_name": "Neutrogena Hydro Boost Water Gel",
+    "brand": "Neutrogena",
+    "category": "Moisturizer",
+    "skin_type": "oily,combination",
+    "price_tier": "Budget",
+    "base_score": 50.0,
+    "barcode": "0070501110478",
+    "stats": {
+      "beneficial": 2,
+      "harmful": 0,
+      "neutral": 2,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Hyaluronic Acid",
+        "inci": "Sodium Hyaluronate",
+        "label": "beneficial",
+        "reason": "Provides intense hydration for oily skin",
+        "concern": "hydrator",
+        "skin": "oily,combination",
+        "ewg": 1
+      },
+      {
+        "name": "Dimethicone",
+        "inci": "Dimethicone",
+        "label": "neutral",
+        "reason": "Silicone that smooths texture",
+        "concern": "emollient",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Humectant that draws moisture to skin",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Phenoxyethanol",
+        "inci": "Phenoxyethanol",
+        "label": "neutral",
+        "reason": "Preservative, generally safe at low concentrations",
+        "concern": "preservative",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P03": {
+    "product_name": "La Roche-Posay Toleriane Double Repair",
+    "brand": "La Roche-Posay",
+    "category": "Moisturizer",
+    "skin_type": "all,sensitive",
+    "price_tier": "Mid",
+    "base_score": 100,
+    "barcode": "3337875545792",
+    "stats": {
+      "beneficial": 4,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Ceramide NP",
+        "inci": "Ceramide NP",
+        "label": "beneficial",
+        "reason": "Repairs compromised skin barrier",
+        "concern": "barrier-repair",
+        "skin": "all,sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Niacinamide",
+        "inci": "Niacinamide",
+        "label": "beneficial",
+        "reason": "Calms skin and reduces pore appearance",
+        "concern": "brightener",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Prebiotic Thermal Water",
+        "inci": "Aqua / Water",
+        "label": "beneficial",
+        "reason": "Soothes and strengthens skin microbiome",
+        "concern": "hydrator",
+        "skin": "sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Shea Butter",
+        "inci": "Butyrospermum Parkii Butter",
+        "label": "beneficial",
+        "reason": "Rich emollient that nourishes dry skin",
+        "concern": "emollient",
+        "skin": "dry,sensitive",
+        "ewg": 1
+      }
+    ]
+  },
+  "P04": {
+    "product_name": "Kiehl's Ultra Facial Cream",
+    "brand": "Kiehl's",
+    "category": "Moisturizer",
+    "skin_type": "all",
+    "price_tier": "Premium",
+    "base_score": 100,
+    "barcode": "3605975028799",
+    "stats": {
+      "beneficial": 4,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Glacial Glycoprotein",
+        "inci": "Pseudoalteromonas Ferment Extract",
+        "label": "beneficial",
+        "reason": "Protects skin in extreme conditions, anti-aging",
+        "concern": "anti-aging",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Squalane",
+        "inci": "Squalane",
+        "label": "beneficial",
+        "reason": "Lightweight oil that mimics skin's natural sebum",
+        "concern": "emollient",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Draws moisture from air into skin",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Apricot Kernel Oil",
+        "inci": "Prunus Armeniaca Kernel Oil",
+        "label": "beneficial",
+        "reason": "Softens and conditions skin",
+        "concern": "emollient",
+        "skin": "normal,dry",
+        "ewg": 2
+      }
+    ]
+  },
+  "P05": {
+    "product_name": "La Roche-Posay Cicaplast Baume B5+",
+    "brand": "La Roche-Posay",
+    "category": "Moisturizer",
+    "skin_type": "normal,dry",
+    "price_tier": "Budget",
+    "base_score": 100,
+    "barcode": "3337872412998",
+    "stats": {
+      "beneficial": 4,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Humectant that draws moisture to the skin",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Panthenol",
+        "inci": "Panthenol",
+        "label": "beneficial",
+        "reason": "Pro-Vitamin B5, soothes and moisturizes irritated skin",
+        "concern": "soothing",
+        "skin": "all,sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Shea Butter",
+        "inci": "Butyrospermum Parkii Butter",
+        "label": "beneficial",
+        "reason": "Rich emollient that nourishes and repairs dry skin",
+        "concern": "emollient",
+        "skin": "dry,sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Madecassoside",
+        "inci": "Madecassoside",
+        "label": "beneficial",
+        "reason": "Centella-derived active with wound-healing and soothing effects",
+        "concern": "soothing",
+        "skin": "sensitive",
+        "ewg": 1
+      }
+    ]
+  },
+  "P06": {
+    "product_name": "Aveeno Daily Moisturizing Lotion",
+    "brand": "Aveeno",
+    "category": "Moisturizer",
+    "skin_type": "dry,sensitive",
+    "price_tier": "Budget",
+    "base_score": 25.0,
+    "barcode": "0381371151035",
+    "stats": {
+      "beneficial": 2,
+      "harmful": 1,
+      "neutral": 1,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Oat Kernel Extract",
+        "inci": "Avena Sativa Kernel Extract",
+        "label": "beneficial",
+        "reason": "Anti-inflammatory, soothes sensitive skin",
+        "concern": "anti-inflammatory",
+        "skin": "sensitive,dry",
+        "ewg": 1
+      },
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Maintains skin hydration",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Dimethicone",
+        "inci": "Dimethicone",
+        "label": "neutral",
+        "reason": "Protective skin barrier agent",
+        "concern": "emollient",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Benzyl Alcohol",
+        "inci": "Benzyl Alcohol",
+        "label": "harmful",
+        "reason": "Can cause contact dermatitis and irritation",
+        "concern": "irritant",
+        "skin": "sensitive",
+        "ewg": 3
+      }
+    ]
+  },
+  "P07": {
+    "product_name": "Nivea Soft Moisturizing Cream",
+    "brand": "Nivea",
+    "category": "Moisturizer",
+    "skin_type": "all",
+    "price_tier": "Budget",
+    "base_score": 50.0,
+    "barcode": "4005808890576",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 1,
+      "neutral": 0,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Jojoba Oil",
+        "inci": "Simmondsia Chinensis Seed Oil",
+        "label": "beneficial",
+        "reason": "Lightweight non-comedogenic emollient",
+        "concern": "emollient",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Vitamin E",
+        "inci": "Tocopheryl Acetate",
+        "label": "beneficial",
+        "reason": "Antioxidant that protects skin cells",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Classic humectant for hydration",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Fragrance",
+        "inci": "Parfum",
+        "label": "harmful",
+        "reason": "Common irritant, can trigger allergies",
+        "concern": "irritant",
+        "skin": "sensitive",
+        "ewg": 3
+      }
+    ]
+  },
+  "P08": {
+    "product_name": "Eucerin Original Healing Cream",
+    "brand": "Eucerin",
+    "category": "Moisturizer",
+    "skin_type": "dry,very dry",
+    "price_tier": "Budget",
+    "base_score": 50.0,
+    "barcode": "0072140000219",
+    "stats": {
+      "beneficial": 2,
+      "harmful": 0,
+      "neutral": 2,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Urea",
+        "inci": "Urea",
+        "label": "beneficial",
+        "reason": "Keratolytic that softens and hydrates very dry skin",
+        "concern": "hydrator",
+        "skin": "dry",
+        "ewg": 1
+      },
+      {
+        "name": "Petrolatum",
+        "inci": "Petrolatum",
+        "label": "neutral",
+        "reason": "Occlusive barrier ingredient",
+        "concern": "occlusives",
+        "skin": "dry",
+        "ewg": 1
+      },
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Humectant for moisture retention",
+        "concern": "hydrator",
+        "skin": "dry,normal",
+        "ewg": 1
+      },
+      {
+        "name": "Mineral Oil",
+        "inci": "Paraffinum Liquidum",
+        "label": "neutral",
+        "reason": "Occlusive, may clog pores for acne-prone skin",
+        "concern": "occlusives",
+        "skin": "dry",
+        "ewg": 2
+      }
+    ]
+  },
+  "P09": {
+    "product_name": "Sebamed Nemlendirici Gündüz Kremi 75 ml",
+    "brand": "Sebamed",
+    "category": "Moisturizer",
+    "skin_type": "all",
+    "price_tier": "Luxury",
+    "base_score": 75.0,
+    "barcode": "4103040167958",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 1,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Humectant that draws moisture into the skin",
+        "concern": "hydrator",
+        "skin": "all,sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Vitamin E",
+        "inci": "Tocopheryl Acetate",
+        "label": "beneficial",
+        "reason": "Antioxidant that protects skin from free radical damage",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Sodium PCA",
+        "inci": "Sodium PCA",
+        "label": "beneficial",
+        "reason": "Natural moisturizing factor that binds water to skin",
+        "concern": "hydrator",
+        "skin": "all,dry",
+        "ewg": 1
+      },
+      {
+        "name": "Dimethicone",
+        "inci": "Dimethicone",
+        "label": "neutral",
+        "reason": "Silicone that smooths skin texture and forms a protective film",
+        "concern": "emollient",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P10": {
+    "product_name": "Tatcha The Water Cream",
+    "brand": "Tatcha",
+    "category": "Moisturizer",
+    "skin_type": "oily,combination",
+    "price_tier": "Luxury",
+    "base_score": 50.0,
+    "barcode": "0653341121028",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 1,
+      "neutral": 0,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Japanese Wild Rose",
+        "inci": "Rosa Canina Fruit Extract",
+        "label": "beneficial",
+        "reason": "Antioxidant-rich botanical that brightens skin",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 2
+      },
+      {
+        "name": "Hadasei-3 Complex",
+        "inci": "Algae Extract",
+        "label": "beneficial",
+        "reason": "Nourishes skin with marine minerals",
+        "concern": "hydrator",
+        "skin": "oily,combination",
+        "ewg": 1
+      },
+      {
+        "name": "Niacinamide",
+        "inci": "Niacinamide",
+        "label": "beneficial",
+        "reason": "Controls sebum and minimizes pores",
+        "concern": "brightener",
+        "skin": "oily",
+        "ewg": 1
+      },
+      {
+        "name": "Alcohol Denat.",
+        "inci": "Alcohol Denat.",
+        "label": "harmful",
+        "reason": "Drying alcohol that can disrupt skin barrier",
+        "concern": "irritant",
+        "skin": "sensitive,dry",
+        "ewg": 3
+      }
+    ]
+  },
+  "P11": {
+    "product_name": "Ziaja Manuka Tree Purifying Cleansing Gel",
+    "brand": "Ziaja",
+    "category": "Cleanser",
+    "skin_type": "normal,dry",
+    "price_tier": "Mid",
+    "base_score": 75.0,
+    "barcode": "5901887044345",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 1,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Sodium Laureth Sulfate",
+        "inci": "Sodium Laureth Sulfate",
+        "label": "neutral",
+        "reason": "Primary cleansing surfactant that creates foam and removes oil",
+        "concern": "surfactant",
+        "skin": "oily,combination",
+        "ewg": 3
+      },
+      {
+        "name": "Cocamidopropyl Betaine",
+        "inci": "Cocamidopropyl Betaine",
+        "label": "beneficial",
+        "reason": "Mild secondary surfactant that stabilizes foam and softens cleansing",
+        "concern": "surfactant",
+        "skin": "all",
+        "ewg": 2
+      },
+      {
+        "name": "Manuka Leaf Extract",
+        "inci": "Leptospermum Scoparium Leaf Extract",
+        "label": "beneficial",
+        "reason": "Antibacterial botanical that purifies and soothes acne-prone skin",
+        "concern": "anti-acne",
+        "skin": "oily,acne-prone",
+        "ewg": 1
+      },
+      {
+        "name": "Lactobionic Acid",
+        "inci": "Lactobionic Acid",
+        "label": "beneficial",
+        "reason": "Gentle PHA that exfoliates and hydrates without irritation",
+        "concern": "exfoliant",
+        "skin": "all,sensitive",
+        "ewg": 1
+      }
+    ]
+  },
+  "P12": {
+    "product_name": "First Aid Beauty Ultra Repair Cream",
+    "brand": "First Aid Beauty",
+    "category": "Moisturizer",
+    "skin_type": "dry,sensitive",
+    "price_tier": "Mid",
+    "base_score": 100,
+    "barcode": "0815517020386",
+    "stats": {
+      "beneficial": 4,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Colloidal Oatmeal",
+        "inci": "Avena Sativa Kernel Flour",
+        "label": "beneficial",
+        "reason": "FDA-approved skin protectant for eczema relief",
+        "concern": "anti-inflammatory",
+        "skin": "sensitive,dry",
+        "ewg": 1
+      },
+      {
+        "name": "Ceramide NP",
+        "inci": "Ceramide NP",
+        "label": "beneficial",
+        "reason": "Restores moisture barrier integrity",
+        "concern": "barrier-repair",
+        "skin": "dry,sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Shea Butter",
+        "inci": "Butyrospermum Parkii Butter",
+        "label": "beneficial",
+        "reason": "Deeply nourishes and softens skin",
+        "concern": "emollient",
+        "skin": "dry",
+        "ewg": 1
+      },
+      {
+        "name": "Allantoin",
+        "inci": "Allantoin",
+        "label": "beneficial",
+        "reason": "Soothes irritation and promotes cell renewal",
+        "concern": "soothing",
+        "skin": "sensitive",
+        "ewg": 1
+      }
+    ]
+  },
+  "P13": {
+    "product_name": "The Ordinary Niacinamide 10% + Zinc 1%",
+    "brand": "The Ordinary",
+    "category": "Serum",
+    "skin_type": "oily,acne-prone",
+    "price_tier": "Budget",
+    "base_score": 100,
+    "barcode": "0769915190311",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Niacinamide",
+        "inci": "Niacinamide",
+        "label": "beneficial",
+        "reason": "Controls sebum, shrinks pores, brightens skin",
+        "concern": "brightener",
+        "skin": "oily,combination",
+        "ewg": 1
+      },
+      {
+        "name": "Zinc PCA",
+        "inci": "Zinc PCA",
+        "label": "beneficial",
+        "reason": "Regulates oil production and reduces acne",
+        "concern": "anti-acne",
+        "skin": "oily,acne-prone",
+        "ewg": 1
+      },
+      {
+        "name": "Tamarind Seed Extract",
+        "inci": "Tamarindus Indica Seed Extract",
+        "label": "beneficial",
+        "reason": "Skin conditioning agent with hydrating properties",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 2
+      }
+    ]
+  },
+  "P14": {
+    "product_name": "The Ordinary Retinol 1% in Squalane",
+    "brand": "The Ordinary",
+    "category": "Serum",
+    "skin_type": "normal,aging",
+    "price_tier": "Budget",
+    "base_score": 33.3,
+    "barcode": "0769915194043",
+    "stats": {
+      "beneficial": 2,
+      "harmful": 1,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Retinol",
+        "inci": "Retinol",
+        "label": "beneficial",
+        "reason": "Clinically proven anti-aging and cell turnover stimulator",
+        "concern": "anti-aging",
+        "skin": "normal,dry",
+        "ewg": 1
+      },
+      {
+        "name": "Squalane",
+        "inci": "Squalane",
+        "label": "beneficial",
+        "reason": "Carrier oil that minimizes irritation from retinol",
+        "concern": "emollient",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "BHT",
+        "inci": "BHT",
+        "label": "harmful",
+        "reason": "Synthetic antioxidant with potential endocrine disruption concerns",
+        "concern": "preservative",
+        "skin": "all",
+        "ewg": 3
+      }
+    ]
+  },
+  "P15": {
+    "product_name": "TruSkin Vitamin C Serum",
+    "brand": "TruSkin",
+    "category": "Serum",
+    "skin_type": "all,dull",
+    "price_tier": "Budget",
+    "base_score": 50.0,
+    "barcode": "0646437501880",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 1,
+      "neutral": 0,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Ascorbic Acid",
+        "inci": "Ascorbic Acid",
+        "label": "beneficial",
+        "reason": "Brightens skin tone and boosts collagen synthesis",
+        "concern": "brightener",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Vitamin E",
+        "inci": "Tocopherol",
+        "label": "beneficial",
+        "reason": "Antioxidant synergist that stabilizes Vitamin C",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Hyaluronic Acid",
+        "inci": "Sodium Hyaluronate",
+        "label": "beneficial",
+        "reason": "Boosts hydration alongside brightening actives",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Witch Hazel",
+        "inci": "Hamamelis Virginiana Extract",
+        "label": "harmful",
+        "reason": "Drying and irritating for sensitive and dry skin types",
+        "concern": "irritant",
+        "skin": "sensitive,dry",
+        "ewg": 2
+      }
+    ]
+  },
+  "P16": {
+    "product_name": "The Inkey List Hyaluronic Acid Serum",
+    "brand": "The Inkey List",
+    "category": "Serum",
+    "skin_type": "all",
+    "price_tier": "Budget",
+    "base_score": 100,
+    "barcode": "5060422297032",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Hyaluronic Acid",
+        "inci": "Sodium Hyaluronate",
+        "label": "beneficial",
+        "reason": "Multi-weight HA for deep and surface hydration",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Matrixyl 3000",
+        "inci": "Palmitoyl Tripeptide-1",
+        "label": "beneficial",
+        "reason": "Peptide complex that stimulates collagen production",
+        "concern": "anti-aging",
+        "skin": "mature",
+        "ewg": 1
+      },
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Moisture magnet for plump, supple skin",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P17": {
+    "product_name": "Estee Lauder Advanced Night Repair",
+    "brand": "Estee Lauder",
+    "category": "Serum",
+    "skin_type": "all,aging",
+    "price_tier": "Luxury",
+    "base_score": 50.0,
+    "barcode": "0027131267256",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 1,
+      "neutral": 0,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "ChronoluxCB Technology",
+        "inci": "Bifida Ferment Lysate",
+        "label": "beneficial",
+        "reason": "Patented repair complex that syncs with skin's night cycle",
+        "concern": "barrier-repair",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Hyaluronic Acid",
+        "inci": "Sodium Hyaluronate",
+        "label": "beneficial",
+        "reason": "8 types of hyaluronic acid for multi-depth hydration",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Tripeptide-32",
+        "inci": "Tripeptide-32",
+        "label": "beneficial",
+        "reason": "Circadian rhythm activator for overnight cell repair",
+        "concern": "anti-aging",
+        "skin": "mature",
+        "ewg": 1
+      },
+      {
+        "name": "Alcohol Denat.",
+        "inci": "Alcohol Denat.",
+        "label": "harmful",
+        "reason": "Can be drying at this concentration level",
+        "concern": "irritant",
+        "skin": "sensitive,dry",
+        "ewg": 3
+      }
+    ]
+  },
+  "P18": {
+    "product_name": "Skinceuticals CE Ferulic",
+    "brand": "Skinceuticals",
+    "category": "Serum",
+    "skin_type": "normal,dry,aging",
+    "price_tier": "Luxury",
+    "base_score": 100,
+    "barcode": "0635494263008",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "L-Ascorbic Acid 15%",
+        "inci": "Ascorbic Acid",
+        "label": "beneficial",
+        "reason": "Gold-standard Vitamin C for collagen and brightening",
+        "concern": "brightener",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Alpha Tocopherol 1%",
+        "inci": "Tocopherol",
+        "label": "beneficial",
+        "reason": "Vitamin E synergizes with C for doubled antioxidant power",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Ferulic Acid 0.5%",
+        "inci": "Ferulic Acid",
+        "label": "beneficial",
+        "reason": "Stabilizes vitamin C and E, extends photoprotection",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P19": {
+    "product_name": "Garnier Vitamin C Brightening Serum",
+    "brand": "Garnier",
+    "category": "Serum",
+    "skin_type": "dull,uneven",
+    "price_tier": "Budget",
+    "base_score": 75.0,
+    "barcode": "3600542433266",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 1,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Ascorbic Acid",
+        "inci": "Ascorbic Acid",
+        "label": "beneficial",
+        "reason": "Brightens dark spots and evens skin tone",
+        "concern": "brightener",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Niacinamide",
+        "inci": "Niacinamide",
+        "label": "beneficial",
+        "reason": "Reduces hyperpigmentation alongside Vitamin C",
+        "concern": "brightener",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Salicylic Acid",
+        "inci": "Salicylic Acid",
+        "label": "beneficial",
+        "reason": "Exfoliates dead skin cells for brighter complexion",
+        "concern": "exfoliant",
+        "skin": "oily,combination",
+        "ewg": 1
+      },
+      {
+        "name": "Propylene Glycol",
+        "inci": "Propylene Glycol",
+        "label": "neutral",
+        "reason": "Carrier solvent, can be irritating in high concentrations",
+        "concern": "solvent",
+        "skin": "sensitive",
+        "ewg": 2
+      }
+    ]
+  },
+  "P20": {
+    "product_name": "Cosrx Snail Mucin 96% Power Essence",
+    "brand": "Cosrx",
+    "category": "Serum",
+    "skin_type": "all",
+    "price_tier": "Mid",
+    "base_score": 100,
+    "barcode": "8809416470009",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Snail Secretion Filtrate",
+        "inci": "Snail Secretion Filtrate",
+        "label": "beneficial",
+        "reason": "96% snail mucin for intense repair and hydration",
+        "concern": "barrier-repair",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Sodium Hyaluronate",
+        "inci": "Sodium Hyaluronate",
+        "label": "beneficial",
+        "reason": "Adds extra moisture to thin serum base",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Betaine",
+        "inci": "Betaine",
+        "label": "beneficial",
+        "reason": "Natural osmolyte that conditions and protects skin",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P21": {
+    "product_name": "Paula's Choice C15 Super Booster",
+    "brand": "Paula's Choice",
+    "category": "Serum",
+    "skin_type": "normal,aging",
+    "price_tier": "Mid",
+    "base_score": 100,
+    "barcode": "0655439077705",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Ascorbic Acid 15%",
+        "inci": "Ascorbic Acid",
+        "label": "beneficial",
+        "reason": "Potent antioxidant for photoaging and brightening",
+        "concern": "brightener",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Vitamin E",
+        "inci": "Tocopherol",
+        "label": "beneficial",
+        "reason": "Stabilizes and amplifies vitamin C efficacy",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Ferulic Acid",
+        "inci": "Ferulic Acid",
+        "label": "beneficial",
+        "reason": "Plant polyphenol that boosts antioxidant protection",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P22": {
+    "product_name": "Timeless 20% Vitamin C + E Ferulic",
+    "brand": "Timeless",
+    "category": "Serum",
+    "skin_type": "all,aging",
+    "price_tier": "Budget",
+    "base_score": 75.0,
+    "barcode": "0858588004725",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 1,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Ascorbic Acid 20%",
+        "inci": "Ascorbic Acid",
+        "label": "beneficial",
+        "reason": "High-dose vitamin C for accelerated brightening",
+        "concern": "brightener",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Tocopherol",
+        "inci": "Tocopherol",
+        "label": "beneficial",
+        "reason": "Antioxidant that prevents oxidative damage",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Ferulic Acid",
+        "inci": "Ferulic Acid",
+        "label": "beneficial",
+        "reason": "Stabilizes vitamin C at 20% for better shelf life",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Propylene Glycol",
+        "inci": "Propylene Glycol",
+        "label": "neutral",
+        "reason": "Solvent used in formula base",
+        "concern": "solvent",
+        "skin": "all",
+        "ewg": 2
+      }
+    ]
+  },
+  "P23": {
+    "product_name": "Cetaphil Gentle Skin Cleanser",
+    "brand": "Cetaphil",
+    "category": "Cleanser",
+    "skin_type": "all,sensitive",
+    "price_tier": "Budget",
+    "base_score": 75.0,
+    "barcode": "0302993921165",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 1,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Niacinamide",
+        "inci": "Niacinamide",
+        "label": "beneficial",
+        "reason": "Soothes and calms while cleansing",
+        "concern": "soothing",
+        "skin": "sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Panthenol",
+        "inci": "Panthenol",
+        "label": "beneficial",
+        "reason": "Provitamin B5, moisturizes and aids skin repair",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Prevents skin from drying out during cleansing",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Cetyl Alcohol",
+        "inci": "Cetyl Alcohol",
+        "label": "neutral",
+        "reason": "Fatty alcohol used as emulsifier, not drying",
+        "concern": "emollient",
+        "skin": "all",
+        "ewg": 2
+      }
+    ]
+  },
+  "P24": {
+    "product_name": "La Roche-Posay Effaclar Gel Cleanser",
+    "brand": "La Roche-Posay",
+    "category": "Cleanser",
+    "skin_type": "oily,acne-prone",
+    "price_tier": "Mid",
+    "base_score": 100,
+    "barcode": "3337872411083",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Salicylic Acid",
+        "inci": "Salicylic Acid",
+        "label": "beneficial",
+        "reason": "Beta hydroxy acid that clears pores of oil and debris",
+        "concern": "exfoliant",
+        "skin": "oily,acne-prone",
+        "ewg": 1
+      },
+      {
+        "name": "Zinc Pidolate",
+        "inci": "Zinc Pidolate",
+        "label": "beneficial",
+        "reason": "Regulates sebum and reduces acne bacteria",
+        "concern": "anti-acne",
+        "skin": "oily",
+        "ewg": 1
+      },
+      {
+        "name": "Thermal Spring Water",
+        "inci": "Aqua",
+        "label": "beneficial",
+        "reason": "Provides natural minerals and soothes skin",
+        "concern": "soothing",
+        "skin": "sensitive",
+        "ewg": 1
+      }
+    ]
+  },
+  "P25": {
+    "product_name": "Bioderma Sensibio H2O Micellar Water",
+    "brand": "Bioderma",
+    "category": "Cleanser",
+    "skin_type": "sensitive",
+    "price_tier": "Mid",
+    "base_score": 100,
+    "barcode": "3401396991779",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Micelles",
+        "inci": "PEG-6 Caprylic/Capric Glycerides",
+        "label": "beneficial",
+        "reason": "Gently lifts makeup and impurities without rubbing",
+        "concern": "cleanser",
+        "skin": "sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Cucumber Extract",
+        "inci": "Cucumis Sativus Fruit Extract",
+        "label": "beneficial",
+        "reason": "Calms and hydrates after cleansing",
+        "concern": "soothing",
+        "skin": "sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Mannose",
+        "inci": "Mannose",
+        "label": "beneficial",
+        "reason": "Sugar that softens and conditions skin",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P26": {
+    "product_name": "CeraVe Foaming Facial Cleanser",
+    "brand": "CeraVe",
+    "category": "Cleanser",
+    "skin_type": "oily,combination",
+    "price_tier": "Budget",
+    "base_score": 75.0,
+    "barcode": "3606000537972",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 1,
+      "total": 4
+    },
+    "ingredients": [
+      {
+        "name": "Niacinamide",
+        "inci": "Niacinamide",
+        "label": "beneficial",
+        "reason": "Maintains skin barrier health during cleansing",
+        "concern": "brightener",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Ceramide NP",
+        "inci": "Ceramide NP",
+        "label": "beneficial",
+        "reason": "Prevents over-stripping of natural ceramides",
+        "concern": "barrier-repair",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Hyaluronic Acid",
+        "inci": "Sodium Hyaluronate",
+        "label": "beneficial",
+        "reason": "Keeps skin hydrated despite foaming action",
+        "concern": "hydrator",
+        "skin": "oily,combination",
+        "ewg": 1
+      },
+      {
+        "name": "Sodium Lauroyl Sarcosinate",
+        "inci": "Sodium Lauroyl Sarcosinate",
+        "label": "neutral",
+        "reason": "Mild surfactant for gentle foaming cleanse",
+        "concern": "surfactant",
+        "skin": "all",
+        "ewg": 2
+      }
+    ]
+  },
+  "P27": {
+    "product_name": "Vanicream Gentle Facial Cleanser",
+    "brand": "Vanicream",
+    "category": "Cleanser",
+    "skin_type": "sensitive",
+    "price_tier": "Budget",
+    "base_score": 100,
+    "barcode": "0345334322085",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Glycerin",
+        "inci": "Glycerin",
+        "label": "beneficial",
+        "reason": "Humectant that protects skin during wash",
+        "concern": "hydrator",
+        "skin": "sensitive,all",
+        "ewg": 1
+      },
+      {
+        "name": "Sodium Cocoyl Glycinate",
+        "inci": "Sodium Cocoyl Glycinate",
+        "label": "beneficial",
+        "reason": "Amino acid-derived surfactant, very mild",
+        "concern": "surfactant",
+        "skin": "sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Betaine",
+        "inci": "Betaine",
+        "label": "beneficial",
+        "reason": "Natural amino acid derivative with conditioning benefits",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P28": {
+    "product_name": "Simple Kind to Skin Moisturising Cleanser",
+    "brand": "Simple",
+    "category": "Cleanser",
+    "skin_type": "sensitive",
+    "price_tier": "Budget",
+    "base_score": 100,
+    "barcode": "5011451103870",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Pro-Vitamin B5",
+        "inci": "Panthenol",
+        "label": "beneficial",
+        "reason": "Moisturizes during cleansing to prevent dryness",
+        "concern": "hydrator",
+        "skin": "sensitive",
+        "ewg": 1
+      },
+      {
+        "name": "Vitamin E",
+        "inci": "Tocopheryl Acetate",
+        "label": "beneficial",
+        "reason": "Antioxidant that protects from free radical damage",
+        "concern": "antioxidant",
+        "skin": "all",
+        "ewg": 1
+      },
+      {
+        "name": "Bisabolol",
+        "inci": "Bisabolol",
+        "label": "beneficial",
+        "reason": "Chamomile-derived soothing agent for sensitive skin",
+        "concern": "soothing",
+        "skin": "sensitive",
+        "ewg": 1
+      }
+    ]
+  },
+  "P29": {
+    "product_name": "Neutrogena Oil-Free Acne Wash",
+    "brand": "Neutrogena",
+    "category": "Cleanser",
+    "skin_type": "oily,acne-prone",
+    "price_tier": "Budget",
+    "base_score": 33.3,
+    "barcode": "0070501017128",
+    "stats": {
+      "beneficial": 2,
+      "harmful": 1,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Salicylic Acid 2%",
+        "inci": "Salicylic Acid",
+        "label": "beneficial",
+        "reason": "Maximum OTC strength BHA for active breakouts",
+        "concern": "anti-acne",
+        "skin": "acne-prone,oily",
+        "ewg": 1
+      },
+      {
+        "name": "Sodium Laureth Sulfate",
+        "inci": "Sodium Laureth Sulfate",
+        "label": "harmful",
+        "reason": "Can strip skin's natural moisture barrier",
+        "concern": "irritant",
+        "skin": "sensitive,dry",
+        "ewg": 2
+      },
+      {
+        "name": "Aloe Vera",
+        "inci": "Aloe Barbadensis Leaf Juice",
+        "label": "beneficial",
+        "reason": "Soothes skin post-cleanse",
+        "concern": "soothing",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  },
+  "P30": {
+    "product_name": "Cosrx Low pH Good Morning Cleanser",
+    "brand": "Cosrx",
+    "category": "Cleanser",
+    "skin_type": "all",
+    "price_tier": "Mid",
+    "base_score": 100,
+    "barcode": "8809416470511",
+    "stats": {
+      "beneficial": 3,
+      "harmful": 0,
+      "neutral": 0,
+      "total": 3
+    },
+    "ingredients": [
+      {
+        "name": "Tea Tree Oil",
+        "inci": "Melaleuca Alternifolia Leaf Oil",
+        "label": "beneficial",
+        "reason": "Antimicrobial, targets acne-causing bacteria",
+        "concern": "anti-acne",
+        "skin": "acne-prone",
+        "ewg": 1
+      },
+      {
+        "name": "Willow Bark Extract",
+        "inci": "Salix Alba Bark Extract",
+        "label": "beneficial",
+        "reason": "Natural source of salicin, gentle exfoliation",
+        "concern": "exfoliant",
+        "skin": "oily,acne-prone",
+        "ewg": 1
+      },
+      {
+        "name": "Betaine",
+        "inci": "Betaine",
+        "label": "beneficial",
+        "reason": "Osmolyte that retains skin moisture",
+        "concern": "hydrator",
+        "skin": "all",
+        "ewg": 1
+      }
+    ]
+  }
+}
