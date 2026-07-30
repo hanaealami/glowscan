@@ -101,6 +101,6 @@ flutter build apk --release
 
 ## Academic Context
 
-Developed as a Final Year Project at **Bilecik Şeyh Edebali Üniversitesi**, Computer Engineering Department, 2025–2026.
+Developed as a Third Year Project at **Bilecik Şeyh Edebali Üniversitesi**, Computer Engineering Department, 2025–2026.
 
 **Author:** Hana Ealami
