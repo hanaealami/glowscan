@@ -1,6 +1,15 @@
-# GlowScan — AI-Powered Cosmetic Ingredient Analyzer
+# GlowScan — On-Device AI Skincare App
 
-GlowScan is an Android mobile application built with Flutter that uses on-device machine learning to help users understand cosmetic products and their ingredients based on their personal skin type.
+GlowScan is an Android app built with Flutter that uses on-device machine learning to tell users their skin type from a selfie and score cosmetic products by how well their ingredients suit that skin type. Everything runs on the phone: no server, no uploaded photos.
+
+## At a glance
+
+- **Skin-type classifier:** EfficientNetV2S, about **87% accuracy**, **inference under 120 ms** on the phone (TFLite INT8)
+- **Data:** 10,217 images merged from 3 Kaggle datasets to fix a heavily overfitting first model
+- **Training:** two-phase transfer learning with augmentation, class weighting and label smoothing; compared EfficientNet-B0, EfficientNetV2S and ResNet50V2
+- **Stack:** Python, TensorFlow/Keras, TensorFlow Lite, Flutter/Dart
+
+![Training history](Skin-Merged/training_history.png)
 
 ## Features
 
@@ -65,18 +74,21 @@ S = (Nf / Nt) × 60 − (Nh / Nt) × 30 + δs × 20 + δb × 10
 ## Project Structure
 
 ```
-glowscan_app/
+glowscan/
 ├── lib/
 │   ├── main.dart               # App entry point & routing
 │   ├── splash_screen.dart      # Splash screen
 │   ├── profile_screen.dart     # Skin type detection (selfie)
 │   ├── scan_screen.dart        # Product scan & search
-│   └── result_screen.dart      # Ingredient analysis & score
+│   ├── product_engine.dart     # Product lookup from products.json
+│   └── results_screen.dart     # Ingredient analysis & score
 ├── assets/
+│   ├── skin_model.tflite       # Skin-type classifier
+│   ├── model.tflite            # Product recognizer
 │   ├── products.json           # 30 products with INCI data
-│   ├── ingredients.json        # EWG ingredient database
 │   ├── skin_labels.txt         # dry / normal / oily
-│   └── product_labels.txt      # P01 – P30 labels
+│   └── labels.txt              # P01 – P30 labels
+├── train_product_v2.py         # Product recognizer training script (Colab)
 ├── android/                    # Android configuration
 └── ios/                        # iOS configuration
 ```
@@ -101,6 +113,6 @@ flutter build apk --release
 
 ## Academic Context
 
-Developed as a Third Year Project at **Bilecik Şeyh Edebali Üniversitesi**, Computer Engineering Department, 2025–2026.
+Design project at **Bilecik Şeyh Edebali University**, Computer Engineering Department (2025–2026), supervised by Dr. Emre Dandıl.
 
-**Author:** Hana Ealami
+**Author:** Hanae Alami · [Portfolio](https://hanaealami.github.io) · [LinkedIn](https://linkedin.com/in/alami-hanae-393314232)
